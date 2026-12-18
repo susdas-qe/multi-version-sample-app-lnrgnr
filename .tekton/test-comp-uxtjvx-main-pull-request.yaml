@@ -34,7 +34,7 @@ spec:
     value: go-app
   pipelineSpec:
     description: |
-      This pipeline is ideal for building demo container images from a Containerfile while maintaining trust after pipeline customization.
+      This pipeline for building demo container images from a Containerfile while maintaining trust after pipeline customization.
 
       This version of pipeline has minimal resource requests set, it's good for demonstrating and testing.
 
